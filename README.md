@@ -4,7 +4,7 @@ Modern Tetris application created for Android using Android Studio. This was my 
 Uploaded recently, though the project was built almost entirely in 2019.
 The code isn't great, but I was/am proud of it. 100% implemented by me in an era pre-AI. 
 
-Features Marathon and 40-lnie Sprint, touch controls or on-screen button controls, six preset maps, selectable rotation systems, adjustable control tunings, and local high scores.
+Features Marathon and 40-line Sprint, touch controls or on-screen button controls, six preset maps, selectable rotation systems, adjustable control tunings, and local high scores.
 
 
 [Video showcasing the project](https://youtu.be/X64lu0Hq4nQ)
