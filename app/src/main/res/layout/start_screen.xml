@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:id="@+id/Start"
+        android:text="Start Game!"
+        android:textAllCaps="false"
+        android:onClick="onStart"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/Start"
+        android:layout_marginTop="15dp"
+        android:id="@+id/Settings"
+        android:text="Settings"
+        android:textAllCaps="false"
+        android:onClick="onSettings"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/Settings"
+        android:layout_marginTop="15dp"
+        android:id="@+id/Maps"
+        android:text="Maps"
+        android:textAllCaps="false"
+        android:onClick="onMaps"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/Maps"
+        android:layout_marginTop="15dp"
+        android:id="@+id/Exit"
+        android:text="Goodbye, App"
+        android:textAllCaps="false"
+        android:onClick="onExit"/>
+
+</RelativeLayout>
